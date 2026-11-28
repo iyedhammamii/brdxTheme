@@ -7,9 +7,11 @@
 </p>
 
 <p align="center">
+  <a href="#preview">Preview</a> ·
   <a href="#variants">Variants</a> ·
   <a href="#palette">Palette</a> ·
   <a href="#installation">Installation</a> ·
+  <a href="#font">Font</a> ·
   <a href="#license">License</a>
 </p>
 
@@ -22,6 +24,30 @@
 - **Folder tabs.** The open tab flows straight into your code.
 - **Clear selection.** The selected file gets a blue tint and a thin outline.
 - **True terminal colors.** Red looks red, green looks green and yellow looks yellow.
+
+## Preview
+
+<p align="center">
+  <img src="screenshots/WINDOW.png" alt="The full VS Code window in brdx Vivid" width="100%">
+</p>
+
+### brdx Teal
+
+<p align="center">
+  <img src="screenshots/teal.png" alt="A Python function in brdx Teal, with teal built-in types and white function calls" width="700">
+</p>
+
+### brdx Mono
+
+<p align="center">
+  <img src="screenshots/mono.png" alt="A Python function in brdx Mono, with white built-in types and function calls" width="700">
+</p>
+
+### brdx Vivid
+
+<p align="center">
+  <img src="screenshots/vivid.png" alt="A Python function in brdx Vivid, with teal built-in types and yellow function calls" width="700">
+</p>
 
 ## Variants
 
@@ -72,6 +98,14 @@ code --install-extension brdx-theme-1.0.0.vsix
 Then press `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and choose **brdx Teal**, **brdx Mono** or **brdx Vivid**.
 
 > brdx is designed for the current VS Code layout with its default tab style. Older versions may look different.
+
+## Font
+
+brdx uses [Fira Code](https://github.com/tonsky/FiraCode) at size 13 as its default editor font. The extension doesn't include the font, so install it on your computer first. Without it, VS Code falls back to Consolas or another monospace font.
+
+- The defaults apply while brdx is installed and enabled, even if another theme is selected.
+- Your own `editor.fontFamily` and `editor.fontSize` settings always take priority.
+- To use Fira Code ligatures, add `"editor.fontLigatures": true` to your `settings.json`.
 
 ## License
 

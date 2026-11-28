@@ -12,6 +12,10 @@
 		"Themes"
 	],
 	"contributes": {
+		"configurationDefaults": {
+			"editor.fontFamily": "'Fira Code', Consolas, 'Courier New', monospace",
+			"editor.fontSize": 13
+		},
 		"themes": [
 			{
 				"label": "brdx Teal",
