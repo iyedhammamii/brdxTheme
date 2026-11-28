@@ -27,10 +27,6 @@
 
 ## Preview
 
-<p align="center">
-  <img src="screenshots/WINDOW.png" alt="The full VS Code window in brdx Vivid" width="100%">
-</p>
-
 ### brdx Teal
 
 <p align="center">
@@ -47,6 +43,12 @@
 
 <p align="center">
   <img src="screenshots/vivid.png" alt="A Python function in brdx Vivid, with teal built-in types and yellow function calls" width="700">
+</p>
+
+### Full window
+
+<p align="center">
+  <img src="screenshots/WINDOW.png" alt="The full VS Code window in brdx Vivid" width="100%">
 </p>
 
 ## Variants
