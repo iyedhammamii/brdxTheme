@@ -1,0 +1,28 @@
+{
+	"name": "brdx-theme",
+	"displayName": "brdx",
+	"description": "A simple, minimal dark theme.",
+	"version": "1.0.0",
+	"publisher": "brdx",
+	"license": "MIT",
+	"engines": {
+		"vscode": "^1.63.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "brdx A (teal types)",
+				"uiTheme": "vs-dark",
+				"path": "./themes/brdx-a-color-theme.json"
+			},
+			{
+				"label": "brdx B (white types)",
+				"uiTheme": "vs-dark",
+				"path": "./themes/brdx-b-color-theme.json"
+			}
+		]
+	}
+}
