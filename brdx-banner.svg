@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="brdx — a dark theme for VS Code">
+<defs>
+  <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#10141a" stop-opacity="1"/>
+    <stop offset=".45" stop-color="#10141a" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#10141a" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx=".18" cy=".35" r=".6">
+    <stop offset="0" stop-color="#5494fb" stop-opacity=".14"/>
+    <stop offset="1" stop-color="#5494fb" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="card"><rect width="1280" height="340" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1280" height="340" fill="#10141a"/>
+  <g opacity=".55"><rect x="720" y="30" width="80" height="7" rx="3.5" fill="#5494fb"/>
+<rect x="809" y="30" width="18" height="7" rx="3.5" fill="#93e2c8"/>
+<rect x="836" y="30" width="34" height="7" rx="3.5" fill="#5494fb"/>
+<rect x="879" y="30" width="62" height="7" rx="3.5" fill="#ff8f40"/>
+<rect x="720" y="66" width="18" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="747" y="66" width="18" height="7" rx="3.5" fill="#93e2c8"/>
+<rect x="720" y="84" width="18" height="7" rx="3.5" fill="#ff8f40"/>
+<rect x="747" y="84" width="18" height="7" rx="3.5" fill="#aad94c"/>
+<rect x="774" y="84" width="34" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="817" y="84" width="26" height="7" rx="3.5" fill="#93e2c8"/>
+<rect x="720" y="102" width="62" height="7" rx="3.5" fill="#ff8f40"/>
+<rect x="720" y="120" width="62" height="7" rx="3.5" fill="#ff8f40"/>
+<rect x="742" y="138" width="48" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="799" y="138" width="34" height="7" rx="3.5" fill="#da70d6"/>
+<rect x="842" y="138" width="26" height="7" rx="3.5" fill="#aad94c"/>
+<rect x="742" y="156" width="62" height="7" rx="3.5" fill="#da70d6"/>
+<rect x="742" y="174" width="34" height="7" rx="3.5" fill="#93e2c8"/>
+<rect x="785" y="174" width="18" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="812" y="174" width="26" height="7" rx="3.5" fill="#d6dee6"/>
+<rect x="847" y="174" width="26" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="720" y="192" width="34" height="7" rx="3.5" fill="#d6dee6"/>
+<rect x="763" y="192" width="62" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="834" y="192" width="62" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="720" y="246" width="80" height="7" rx="3.5" fill="#da70d6"/>
+<rect x="742" y="264" width="80" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="831" y="264" width="80" height="7" rx="3.5" fill="#d6dee6"/>
+<rect x="920" y="264" width="18" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="720" y="282" width="18" height="7" rx="3.5" fill="#ff8f40"/>
+<rect x="747" y="282" width="34" height="7" rx="3.5" fill="#aad94c"/>
+<rect x="790" y="282" width="80" height="7" rx="3.5" fill="#ff8f40"/>
+<rect x="879" y="282" width="48" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="742" y="300" width="26" height="7" rx="3.5" fill="#8691a1"/>
+<rect x="742" y="318" width="48" height="7" rx="3.5" fill="#da70d6"/>
+<rect x="799" y="318" width="80" height="7" rx="3.5" fill="#8691a1"/></g>
+  <rect x="640" width="640" height="340" fill="url(#fade)"/>
+  <rect width="1280" height="340" fill="url(#glow)"/>
+  <!-- line-number gutter -->
+  <g font-family="'JetBrains Mono','Cascadia Code','SF Mono',Consolas,Menlo,monospace" font-size="12" fill="#252e3d" text-anchor="end">
+    <text x="698" y="37">1</text><text x="698" y="55">2</text><text x="698" y="73">3</text><text x="698" y="91">4</text><text x="698" y="109">5</text><text x="698" y="127">6</text><text x="698" y="145">7</text><text x="698" y="163">8</text><text x="698" y="181">9</text><text x="698" y="199">10</text><text x="698" y="217">11</text><text x="698" y="235">12</text><text x="698" y="253">13</text><text x="698" y="271">14</text><text x="698" y="289">15</text><text x="698" y="307">16</text><text x="698" y="325">17</text>
+  </g>
+  <g transform="translate(96,72) scale(1.0666666666666667)">
+<rect x="1.5" y="1.5" width="117" height="117" rx="28" fill="#161c26" stroke="#252e3d" stroke-width="3"/>
+<rect x="26" y="29" width="46" height="10" rx="5" fill="#5494fb"/>
+<rect x="40" y="47" width="54" height="10" rx="5" fill="#93e2c8"/>
+<rect x="40" y="65" width="34" height="10" rx="5" fill="#aad94c"/>
+<rect x="26" y="83" width="22" height="10" rx="5" fill="#ff8f40"/>
+<rect x="56" y="79" width="4" height="18" rx="2" fill="#d6dee6" opacity=".9"/>
+</g>
+  <g transform="translate(258,76) scale(1.2)" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6.5 6.5V93.5 M6.5 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0" stroke="#d6dee6"/>
+<path d="M88.5 93.5V70a30 30 0 0 1 30-30h6" stroke="#d6dee6"/>
+<path d="M220.5 6.5V93.5" stroke="#d6dee6"/>
+<path d="M160.5 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0" stroke="#d6dee6"/>
+<path d="M246.5 40.5L299.5 93.5" stroke="#5494fb"/>
+<path d="M299.5 40.5L246.5 93.5" stroke="#aad94c"/>
+</g>
+  <text x="96" y="236" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Consolas,Menlo,monospace" font-size="21" fill="#8691a1"><tspan fill="#da70d6">@</tspan>theme <tspan fill="#d6dee6">brdx</tspan> <tspan fill="#252e3d">—</tspan> a calm dark theme for <tspan fill="#5494fb">VS Code</tspan></text>
+  <rect x="96" y="252" width="24" height="24" rx="7" fill="#5494fb"/>
+<rect x="130" y="252" width="24" height="24" rx="7" fill="#93e2c8"/>
+<rect x="164" y="252" width="24" height="24" rx="7" fill="#aad94c"/>
+<rect x="198" y="252" width="24" height="24" rx="7" fill="#ff8f40"/>
+<rect x="232" y="252" width="24" height="24" rx="7" fill="#da70d6"/>
+<rect x="266" y="252" width="24" height="24" rx="7" fill="#d6dee6"/>
+  <text x="310" y="270" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Consolas,Menlo,monospace" font-size="15" fill="#8691a1">brdx-a · brdx-b</text>
+  <rect x=".5" y=".5" width="1279" height="339" rx="19.5" fill="none" stroke="#252e3d"/>
+</g>
+</svg>

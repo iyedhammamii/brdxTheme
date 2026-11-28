@@ -1,0 +1,4 @@
+# files for GitHub only
+.github/**
+*.svg
+.gitignore
