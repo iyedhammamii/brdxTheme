@@ -1,6 +1,6 @@
 {
 	"$schema": "vscode://schemas/color-theme",
-	"name": "brdx A (teal types)",
+	"name": "brdx Vivid",
 	"type": "dark",
 	"colors": {
 		"activityBar.activeBackground": "#00000000",
@@ -535,6 +535,31 @@
 			],
 			"settings": {
 				"foreground": "#93e2c8"
+			}
+		},
+		{
+			"name": "Function calls",
+			"scope": [
+				"meta.function-call.generic.python",
+				"support.function.builtin.python",
+				"support.function.magic.python",
+				"support.type.exception.python",
+				"meta.function-call entity.name.function",
+				"support.function.console",
+				"support.function.js",
+				"support.function.ts"
+			],
+			"settings": {
+				"foreground": "#ffcb6b"
+			}
+		},
+		{
+			"name": "Magic method definitions stay plain",
+			"scope": [
+				"meta.function.python > support.function.magic.python"
+			],
+			"settings": {
+				"foreground": "#d6dee6"
 			}
 		}
 	]

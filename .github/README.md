@@ -17,7 +17,7 @@
 
 ## Why brdx
 
-- **Quiet code.** Variables, function names, calls and symbols stay plain white, so color only marks what matters.
+- **Quiet code.** Variables, function names and symbols stay plain white, so color only marks what matters.
 - **One surface.** The editor, side bars and terminal share one deep background, set in a soft blue-grey frame.
 - **Folder tabs.** The open tab flows straight into your code.
 - **Clear selection.** The selected file gets a blue tint and a thin outline.
@@ -25,10 +25,11 @@
 
 ## Variants
 
-| Theme | Built-in types such as `str`, `int` and `dict` |
-|---|---|
-| **brdx A (teal types)** | Teal, so types stand out |
-| **brdx B (white types)** | White, for an even calmer look |
+| Theme | Built-in types such as `str` and `int` | Function calls |
+|---|---|---|
+| **brdx Teal** | Teal, so types stand out | White |
+| **brdx Mono** | White, for the calmest look | White |
+| **brdx Vivid** | Teal | Warm yellow, along with built-in exceptions |
 
 Everything else is identical.
 
@@ -38,12 +39,13 @@ Everything else is identical.
 
 | Color | Hex | Used for |
 |---|---|---|
-| White | `#d6dee6` | Variables, functions, calls and symbols |
+| White | `#d6dee6` | Variables, function definitions and symbols, plus calls in Teal and Mono |
 | Blue | `#5494fb` | Keywords, tags and keys |
 | Green | `#aad94c` | Strings and docstrings |
 | Orange | `#ff8f40` | Numbers, `None`, `True` and `False` |
 | Pink | `#da70d6` | Decorators, escapes and placeholders |
-| Teal | `#93e2c8` | `self`, `cls`, `this`, regular expressions and, in A, built-in types |
+| Teal | `#93e2c8` | `self`, `cls`, `this`, regular expressions and, in Teal and Vivid, built-in types |
+| Yellow | `#ffcb6b` | Function calls and built-in exceptions in Vivid |
 | Grey | `#7c8188` | Comments, in italics |
 
 ### Window
@@ -67,7 +69,7 @@ npx @vscode/vsce package --allow-missing-repository
 code --install-extension brdx-theme-1.0.0.vsix
 ```
 
-Then press `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and choose **brdx A** or **brdx B**.
+Then press `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and choose **brdx Teal**, **brdx Mono** or **brdx Vivid**.
 
 > brdx is designed for the current VS Code layout with its default tab style. Older versions may look different.
 

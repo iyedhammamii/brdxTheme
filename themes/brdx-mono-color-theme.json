@@ -1,6 +1,6 @@
 {
 	"$schema": "vscode://schemas/color-theme",
-	"name": "brdx B (white types)",
+	"name": "brdx Mono",
 	"type": "dark",
 	"colors": {
 		"activityBar.activeBackground": "#00000000",

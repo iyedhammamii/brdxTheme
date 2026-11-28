@@ -14,14 +14,19 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "brdx A (teal types)",
+				"label": "brdx Teal",
 				"uiTheme": "vs-dark",
-				"path": "./themes/brdx-a-color-theme.json"
+				"path": "./themes/brdx-teal-color-theme.json"
 			},
 			{
-				"label": "brdx B (white types)",
+				"label": "brdx Mono",
 				"uiTheme": "vs-dark",
-				"path": "./themes/brdx-b-color-theme.json"
+				"path": "./themes/brdx-mono-color-theme.json"
+			},
+			{
+				"label": "brdx Vivid",
+				"uiTheme": "vs-dark",
+				"path": "./themes/brdx-vivid-color-theme.json"
 			}
 		]
 	}
