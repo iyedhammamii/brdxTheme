@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../brdx-banner.svg" alt="brdx, a calm dark theme for VS Code" width="100%">
+  <img src=".github/brdx-banner.png" alt="brdx, a calm dark theme for VS Code" width="100%">
 </p>
 
 <p align="center">
@@ -30,25 +30,25 @@
 ### brdx Teal
 
 <p align="center">
-  <img src="screenshots/teal.png" alt="A Python function in brdx Teal, with teal built-in types and white function calls" width="700">
+  <img src=".github/screenshots/teal.png" alt="A Python function in brdx Teal, with teal built-in types and white function calls" width="700">
 </p>
 
 ### brdx Mono
 
 <p align="center">
-  <img src="screenshots/mono.png" alt="A Python function in brdx Mono, with white built-in types and function calls" width="700">
+  <img src=".github/screenshots/mono.png" alt="A Python function in brdx Mono, with white built-in types and function calls" width="700">
 </p>
 
 ### brdx Vivid
 
 <p align="center">
-  <img src="screenshots/vivid.png" alt="A Python function in brdx Vivid, with teal built-in types and yellow function calls" width="700">
+  <img src=".github/screenshots/vivid.png" alt="A Python function in brdx Vivid, with teal built-in types and yellow function calls" width="700">
 </p>
 
 ### Full window
 
 <p align="center">
-  <img src="screenshots/WINDOW.png" alt="The full VS Code window in brdx Vivid" width="100%">
+  <img src=".github/screenshots/WINDOW.png" alt="The full VS Code window in brdx Vivid" width="100%">
 </p>
 
 ## Variants
@@ -88,31 +88,34 @@ Everything else is identical.
 
 ## Installation
 
-You need [Node.js](https://nodejs.org) to build the package.
+1. Open the **Extensions** view in VS Code (`Ctrl+Shift+X`, or `Cmd+Shift+X` on macOS).
+2. Search for **brdx** and click **Install**.
+3. Press `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and choose **brdx Teal**, **brdx Mono** or **brdx Vivid**.
+
+To build it from source, with [Node.js](https://nodejs.org) installed:
 
 ```bash
 git clone https://github.com/iyedhammamii/brdxTheme.git
 cd brdxTheme
-npx @vscode/vsce package --allow-missing-repository
+npx @vscode/vsce package
 code --install-extension brdx-theme-1.0.0.vsix
 ```
-
-Then press `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and choose **brdx Teal**, **brdx Mono** or **brdx Vivid**.
 
 > brdx is designed for the current VS Code layout with its default tab style. Older versions may look different.
 
 ## Font
 
-brdx uses [Fira Code](https://github.com/tonsky/FiraCode) at size 13 as its default editor font. The extension doesn't include the font, so install it on your computer first. Without it, VS Code falls back to Consolas or another monospace font.
+The screenshots use [Fira Code](https://github.com/tonsky/FiraCode). It isn't included with the theme. To use it, install the font and add this to your `settings.json`:
 
-- The defaults apply while brdx is installed and enabled, even if another theme is selected.
-- Your own `editor.fontFamily` and `editor.fontSize` settings always take priority.
-- To use Fira Code ligatures, add `"editor.fontLigatures": true` to your `settings.json`.
+```json
+"editor.fontFamily": "'Fira Code', Consolas, 'Courier New', monospace",
+"editor.fontSize": 13
+```
 
 ## License
 
-[MIT](../LICENSE.md)
+[MIT](LICENSE.md)
 
 <p align="center">
-  <img src="../brdx-logo.svg" alt="brdx logo" width="72">
+  <img src="icon.png" alt="brdx logo" width="72">
 </p>

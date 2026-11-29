@@ -3,8 +3,13 @@
 	"displayName": "brdx",
 	"description": "A simple, minimal dark theme.",
 	"version": "1.0.0",
-	"publisher": "brdx",
+	"publisher": "iyedhammami",
 	"license": "MIT",
+	"icon": "icon.png",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/iyedhammamii/brdxTheme.git"
+	},
 	"engines": {
 		"vscode": "^1.63.0"
 	},
@@ -12,10 +17,6 @@
 		"Themes"
 	],
 	"contributes": {
-		"configurationDefaults": {
-			"editor.fontFamily": "'Fira Code', Consolas, 'Courier New', monospace",
-			"editor.fontSize": 13
-		},
 		"themes": [
 			{
 				"label": "brdx Teal",
